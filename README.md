@@ -44,10 +44,12 @@ This project demonstrates my ability to:
 - Applied conditional formatting to highlight revenue patterns
   
 ## 📊 Key Performance Indicators
-- Total Revenue
-- Total Units Sold
-- Total Transactions
-- Average Price
+| KPI | Value |
+| -------------------- | --------------- |
+| Total Revenue | $780,453 |
+| Total Units Sold | 257 |
+| Total Transactions | 118,363 |
+| Average Price | $7.07 |
 
 ## 📈 Dashboard Analysis
 The dashboard analyzes:
