@@ -1,5 +1,4 @@
 # 📊 Sales Analysis Dashboard - Excel Dashboard
-<img width="100%" height="auto" alt="Class Activity Refurbished - Excel 2025-08-30 6_19_36 AM" src="https://github.com/user-attachments/assets/d8e0963c-c2f9-44a6-9f31-27d23342f350" />
 
 ## Table of Contents
 - [Project Overview](#-project-overview)
@@ -66,7 +65,7 @@ The dashboard analyzes:
 - <a href="https://github.com/NuelzHeart/Sales-Performance-Dashboard/blob/main/Mc%20Donald.xlsx">Dataset</a>
 
 ## 🖥 Dashboard
-- <a href="https://github.com/NuelzHeart/Sales-Performance-Dashboard/blob/main/Dashboard.png">View Dashboard</a>
+![Dashboard](Dashboard.png)
 
 ## 🔍 Project Insights
 - Sales are driven mainly by core fast-food products such as Burgers, which contribute the highest revenue.
